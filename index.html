@@ -3,10 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TaskFlow</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <nav>
+            <ul><li>
+                Dashboard
+            </li>
+        <li>
+            My Task
+        </li>
+        <li>Completed Tasks</li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Dashboard Summary</h1>
+        <div id="cards">
+            <div class="card1">Total Task</div>
+            <div class="card2">Pending Task</div>
+            <div class="card3">completed Task</div>
+        </div>
+    </main>
+    <form>
+        <ul>
+            <li>Task Title</li>
+            <li>Task Description</li>
+            <li>Task Priortiy</li>
+            <li>Due Date</li>
+            <li><button id="addTAsk"" onclick="showForm(event)">Add Task Button</button></li>
+        </ul>
+    </form>
+    <form id="formElement" style="display: none;">
+        <input type="text" placeholder="Enter Task Title"id="title" required>
+        <input type="text" placeholder="Enter Task Description" id="description" required>
+        <input type="text" placeholder="Enter Task Priortiy" id="priority" required>
+        <input type="text" name="" placeholder="Enter Due Date" id="dueDate" required>
+        <button id="submitBtn" type="submit">Submit</button>
+    </form>
+    <div id="displayTask">
+        <h2>Display Task</h2>
+        <ul>
+            <li>task title</li>
+            <li>description</li>
+            <li>priority</li>
+            <li>due date</li>
+            <li>current status</li>
+        </ul>
+        <div class="btns">
+        <button class="completeBtn">Complete</button>
+        <button class="editBtn">Edit</button>
+        <button class="dltBtn">Delete</button>
+    </div>
     
 </body>
 <script src="script.js"></script>

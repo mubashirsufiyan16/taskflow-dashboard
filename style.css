@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+    background-color: lightgray;
+}
+
+nav{
+    background-color: rgb(79, 79, 192);
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+}
+ul{
+    background-color: transparent;
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    text-align: center;
+    justify-content: center;
+}
+li{
+    background-color: transparent;
+}
+main h1{
+    color :rgb(0, 0, 0);
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+#cards{
+    display: flex;
+    gap:30px;
+    margin: 20px;
+}
+.card1{
+    border: 1px solid black;
+    width: auto;
+    height: auto;
+    padding: 30px;
+    border-radius: 20px;
+    color :aliceblue;
+    background-color: lightskyblue;
+    font-size: 28px;
+}
+.card2{
+    border: 1px solid black;
+    width: auto;
+    height: auto;
+    padding: 30px;
+    border-radius: 20px;
+    color: aliceblue;
+    background-color: lightskyblue;
+    font-size: 28px;
+}
+.card3{
+    border: 1px solid black;
+    width: auto;
+    height: auto;
+    padding: 30px;
+    border-radius: 20px;
+    color:aliceblue;
+    background-color: lightskyblue;
+    font-size: 28px;
+}
+form{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+form li{
+    font-size: 20px;
+    font-weight: 1000;
+}
+#addTAsk{
+    border: 1px solid black;
+    font-size: 20px;
+    padding: 7px;
+    border-radius: 10px;
+    background-color: yellow;
+    cursor: pointer;
+}
+form input{
+    font-size: 20px;
+    width: 90px;
+    height: 30px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+#displayTask ul li{
+    margin: 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+    font-size: 20px;
+    
+}
+#displayTask{
+    border: 1px solid black;
+    margin-top: 20px;
+    border-radius: 20px;
+    padding: 12px;
+}
+.btns button{
+    font-size: 15px;
+    color :black;
+    position: static;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid black;
+    background-color: aliceblue;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: inline;
+    flex-direction: row-reverse;
+}
+#formElement{
+    margin-top: 20px;
+    background-color: rgb(184, 178, 178);
+}
+#formElement input{
+    width: 80%;
+    height: 90%;
+    padding: 10px;
+    border-radius: 15px;
+    margin: 20px;
+}
+#submitBtn{
+    display: block;
+    justify-content: center;
+    font-size: 24px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid black;   
+    margin: 20px;
+}
