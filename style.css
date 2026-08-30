@@ -1,84 +1,90 @@
 *{
     box-sizing: border-box;
-    background-color: lightgray;
 }
-
-nav{
-    background-color: rgb(79, 79, 192);
+html{
+    background-color: rgb(235, 235, 235);
+}
+body{
+    width: 60%;
+    background-color: white;
+    margin:20px auto;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px black;
+}
+#totalTask {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#taskCount {
+    font-size: 25px;
+    font-weight: bold;
+}
+.buttonClass{
+    background-color:#27f538;
     border: 1px solid black;
     padding: 10px;
     border-radius: 10px;
-    color: white;
-    font-size: 20px;
+    color: black;
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    cursor: pointer;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    font-size: 30px;
+    justify-content: center;
+    align-items: center;
 }
 ul{
     background-color: transparent;
-    display: flex;
-    gap: 30px;
     list-style: none;
     text-align: center;
-    justify-content: center;
 }
 li{
     background-color: transparent;
 }
 main h1{
     color :rgb(0, 0, 0);
+    background-color: white;
     font-size: 30px;
     font-family: Arial, Helvetica, sans-serif;
     text-transform: uppercase;
+}
+main p{
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 #cards{
     display: flex;
     gap:30px;
     margin: 20px;
 }
-.card1{
+#cards div{
     border: 1px solid black;
-    width: auto;
-    height: auto;
     padding: 30px;
     border-radius: 20px;
-    color :aliceblue;
-    background-color: lightskyblue;
+    color :#1e3a5f;
+    background-color: #e8f1ff;
     font-size: 28px;
-}
-.card2{
-    border: 1px solid black;
-    width: auto;
-    height: auto;
-    padding: 30px;
-    border-radius: 20px;
-    color: aliceblue;
-    background-color: lightskyblue;
-    font-size: 28px;
-}
-.card3{
-    border: 1px solid black;
-    width: auto;
-    height: auto;
-    padding: 30px;
-    border-radius: 20px;
-    color:aliceblue;
-    background-color: lightskyblue;
-    font-size: 28px;
+
 }
 form{
-    border: 1px solid black;
-    border-radius: 10px;
+    display: flex;
+    flex-direction: row-reverse;
 }
 form li{
     font-size: 20px;
     font-weight: 1000;
+    text-align: left;
 }
-#addTAsk{
-    border: 1px solid black;
-    font-size: 20px;
-    padding: 7px;
-    border-radius: 10px;
-    background-color: yellow;
-    cursor: pointer;
-}
+
 form input{
     font-size: 20px;
     width: 90px;
@@ -86,24 +92,13 @@ form input{
     background-color: white;
     border: 1px solid black;
 }
-
-#displayTask ul li{
-    margin: 20px;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    text-transform: capitalize;
-    font-size: 20px;
-    
-}
-#displayTask{
-    border: 1px solid black;
-    margin-top: 20px;
-    border-radius: 20px;
-    padding: 12px;
+form ul{
+    text-align: left;
+    padding: 10px;
 }
 .btns button{
     font-size: 15px;
     color :black;
-    position: static;
     padding: 10px;
     border-radius: 20px;
     border: 1px solid black;
@@ -112,11 +107,11 @@ form input{
     text-transform: uppercase;
     font-weight: 600;
     display: inline;
-    flex-direction: row-reverse;
 }
 #formElement{
     margin-top: 20px;
-    background-color: rgb(184, 178, 178);
+    background-color: rgb(251, 251, 251);
+    border: 1px solid grey;
 }
 #formElement input{
     width: 80%;
@@ -127,10 +122,41 @@ form input{
 }
 #submitBtn{
     display: block;
-    justify-content: center;
-    font-size: 24px;
+   margin: 10px auto;
+}
+#taskTable {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
     background-color: white;
-    border-radius: 10px;
-    border: 1px solid black;   
-    margin: 20px;
+}
+
+#taskTable th,
+#taskTable td {
+    padding: 15px;
+    text-align: left;
+}
+
+#taskTable th,.nav  {
+    background-color: #2773F5;
+    border-radius:  10px;
+    color: white;
+    font-size: 18px;
+}
+
+#taskTable td {
+    font-size: 26px;
+}
+
+.Button {
+    margin: 0 3px;
+    padding: 8px 12px;
+    border: 1px solid black;
+    background: #000;
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.completed{
+    text-decoration: line-through;
 }
