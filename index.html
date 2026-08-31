@@ -3,10 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TaskFlow</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <nav class="nav">
+            <ul>
+                <li>
+                Dashboard
+            </li>
+        <li>
+            My Task
+        </li>
+        <li>Completed Tasks</li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Dashboard Summary</h1>
+        <p>Manage your daily tasks efficiently with TaskFlow. Add, update, and track your tasks in one simple dashboard. Stay organized and keep your work on schedule.</p>
+        <div id="cards">
+           <div id="totalTask">Total Task
+            <br>
+            <span id="taskCount">0</span>
+            </div>
+            <div class="pendingTask">Pending Task
+                <br>
+                <span id="pendingCount">0</span>
+            </div>
+            <div class="completedTask">completed Task
+                <br>
+                <span id="completedCount">0</span>
+            </div>
+        </div>
+    </main>
+    <form>
+        <ul>
+            <li><button id="addTAsk" class="buttonClass"  onclick="showForm(event)" >Add Task Button</button></li>
+        </ul>
+    </form>
+    <form id="formElement" style="display: none;" >
+        <input type="text" placeholder="Enter Task Title"id="title" required>
+        <input type="text" placeholder="Enter Task Description" id="description">
+        <input type="text" placeholder="Enter Task Priortiy" id="priority">
+        <input type="text" name="" placeholder="Enter Due Date" id="dueDate">
+        <button id="submitBtn" class="buttonClass"  type="submit">Submit</button>
+    </form>
+
+ <table id="taskTable">
+    <thead>
+        <tr>
+            <th>Task Title</th>
+            <th>Description</th>
+            <th>Priority</th>
+            <th>Due Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody id="taskList"></tbody>
+</table>
     
 </body>
 <script src="script.js"></script>
